@@ -1,0 +1,3 @@
+<?php
+$nombres = ["iker", "Miguel"];
+?>
